@@ -1,9 +1,9 @@
 
-# FontGhost – Invisible Changes Detector
+# DocuTrace – Invisible Changes Detector
 
 ## Project Description
 
-FontGhost is a document integrity analysis application
+DocuTrace is a document integrity analysis application
 that compares two digital documents and detects
 visible and hidden differences.
 
